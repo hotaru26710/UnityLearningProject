@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Foam_down
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: 1740930841, guid: 4528f5dc6e4a0e34096dcec6de9a67d9, type: 3}
+  - {fileID: 613094208, guid: 4528f5dc6e4a0e34096dcec6de9a67d9, type: 3}
+  - {fileID: 1753378744, guid: 4528f5dc6e4a0e34096dcec6de9a67d9, type: 3}
+  - {fileID: -93125093, guid: 4528f5dc6e4a0e34096dcec6de9a67d9, type: 3}
+  - {fileID: 1175955952, guid: 4528f5dc6e4a0e34096dcec6de9a67d9, type: 3}
+  - {fileID: -683399333, guid: 4528f5dc6e4a0e34096dcec6de9a67d9, type: 3}
+  - {fileID: 2022826609, guid: 4528f5dc6e4a0e34096dcec6de9a67d9, type: 3}
+  - {fileID: -843650250, guid: 4528f5dc6e4a0e34096dcec6de9a67d9, type: 3}
+  m_MinSpeed: 5
+  m_MaxSpeed: 5
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0
